@@ -1,0 +1,106 @@
+@charset 'UTF-8';
+
+@font-face {
+    font-family: 'xilosa';
+    src: url('fontes/xilosa_.ttf');
+}
+
+@font-face {
+    font-family: 'elite';
+    src: url('fontes/SpecialElite-Regular.ttf');
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    min-width:  768px;
+}
+
+header {
+    background-color: #F7C184;;
+    padding: 50px;
+    border: 10px double #000;
+    outline: 1px solid #000;
+    outline-offset: -10px;
+}
+
+header > h1 {
+    text-align: center;
+    font-family: 'xilosa';
+    font-size: 100px;
+}
+
+header > p {
+    text-align: center;
+    font-family: 'xilosa';
+    font-size: 30px;
+    margin: 10px;
+}
+
+header > p > a {
+    text-decoration: none;
+    color: #000;
+}
+
+header > p > a:hover {
+    color: white;
+}
+
+main > section {
+    text-align: left;
+    font-family: 'elite';
+    font-size: 50px;
+    padding: 30px;
+}
+
+main > section.imagem {
+    color: white;
+    text-shadow: 2px 2px 4px #000000;
+    box-shadow: inset 6px 6px 13px 0px rgba(0, 0, 0, 0.329);
+
+}
+
+main > section#imagem1 {
+    background-image: url('imagens/background001.jpg');
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: right center;
+}
+
+main > section#imagem2 {
+    background-image: url('imagens/background002.jpg');
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+main > section.imagem > p {
+    background-color: rgba(0, 0, 0, 0.596);
+    width: 700px;
+    padding: 20px;
+
+}
+
+footer {
+    background-color: #F7C184;
+    border: 2px solid #000;
+    margin-top: 200px;
+}
+footer > p {
+    font-family: 'xilosa';
+    font-size: 25px;
+    margin: 15px;
+    text-align: center;
+}
+
+footer > p > a {
+    text-decoration: none;
+    color: #000;
+}
+
+footer > p > a:hover {
+    color: white;
+}
